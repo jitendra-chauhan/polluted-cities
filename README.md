@@ -1,8 +1,10 @@
 # polluted-cities
 
-# Start The Server
-    1: npm install
-    2: npm start
+# Install dependencies
+  npm install
 
-# Call Local API
+# Run the project
+  npm start
+
+# Example usage: Call Local API
 http://localhost:3000/cities?country=PL&page=1&limit=10
