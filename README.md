@@ -4,5 +4,5 @@
     1: npm install
     2: npm start
 
-# call local api
+# Call Local API
 http://localhost:3000/cities?country=PL&page=1&limit=10
